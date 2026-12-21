@@ -1,4 +1,4 @@
-package com.example.notification_service.Entity;
+package com.example.notification_service.entity;
 
 public enum DeliveryStatus {
     PENDING,
